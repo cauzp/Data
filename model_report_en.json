@@ -1,0 +1,50 @@
+[
+  {
+    "Model":"XGBoost",
+    "Train MSE":1201.6392,
+    "Test MSE":1074.4964,
+    "Train R²":0.5587,
+    "Test R²":0.72,
+    "Test MAE":24.4374
+  },
+  {
+    "Model":"LightGBM",
+    "Train MSE":983.9633,
+    "Test MSE":1077.524,
+    "Train R²":0.6386,
+    "Test R²":0.7192,
+    "Test MAE":23.9087
+  },
+  {
+    "Model":"RandomForest",
+    "Train MSE":1177.7623,
+    "Test MSE":861.3282,
+    "Train R²":0.5675,
+    "Test R²":0.7756,
+    "Test MAE":22.26
+  },
+  {
+    "Model":"GBM",
+    "Train MSE":1277.3216,
+    "Test MSE":1040.7866,
+    "Train R²":0.5309,
+    "Test R²":0.7288,
+    "Test MAE":24.5743
+  },
+  {
+    "Model":"Ridge",
+    "Train MSE":1054.4143,
+    "Test MSE":946.3396,
+    "Train R²":0.6128,
+    "Test R²":0.7534,
+    "Test MAE":24.1496
+  },
+  {
+    "Model":"OLS",
+    "Train MSE":1054.4143,
+    "Test MSE":946.3396,
+    "Train R²":0.6128,
+    "Test R²":0.7534,
+    "Test MAE":24.1496
+  }
+]
